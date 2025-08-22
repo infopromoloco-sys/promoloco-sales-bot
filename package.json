@@ -1,0 +1,23 @@
+{
+  "name": "promoloco-sales-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that tracks daily sales and posts a top 3 leaderboard at 21:00 America/Toronto.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "sales",
+    "leaderboard"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "14.14.1",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.2"
+  }
+}
